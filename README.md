@@ -3,87 +3,46 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ammendezuc3m"><strong>Research GitHub</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/albertomx2?tab=repositories"><strong>Explore my repositories</strong></a>
+  <strong>Telecommunications engineer · Researcher · Software builder</strong><br>
+  <a href="https://github.com/ammendezuc3m">Research GitHub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/albertomx2?tab=repositories">All repositories</a>
 </p>
 
-I am a telecommunications engineer and researcher based in Madrid, Spain. Beyond my work in wireless sensing, robotics and digital twins, I build software, AI applications and automation tools that turn ideas into usable products.
+## Featured projects
 
-## Selected projects
+<p align="center">
+  <a href="https://github.com/albertomx2/ariadne"><img width="48%" src="./assets/projects/ariadne.svg" alt="Ariadne — Inclusive classroom and communication tools" /></a>
+  <a href="https://github.com/albertomx2/fluentlab"><img width="48%" src="./assets/projects/fluentlab.svg" alt="FluentLab — Grammar, vocabulary and AI-assisted spaced review" /></a>
+  <a href="https://github.com/albertomx2/cesta-clara"><img width="48%" src="./assets/projects/cesta-clara.svg" alt="Cesta Clara — Compare grocery prices and build smarter lists" /></a>
+  <a href="https://github.com/albertomx2/AItana"><img width="48%" src="./assets/projects/aitana.svg" alt="AItana — Telegram assistant with memory and expense logging" /></a>
+  <a href="https://github.com/albertomx2/movie-matcher"><img width="48%" src="./assets/projects/movie-matcher.svg" alt="Movie Matcher — Discover, propose and vote on movies together" /></a>
+  <a href="https://github.com/albertomx2/comedor-invisible"><img width="48%" src="./assets/projects/comedor.svg" alt="Comedor Invisible — Local food sharing and map-based reservations" /></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Websites & collaborations
 
-### [Ariadne](https://github.com/albertomx2/ariadne)
-**Accessible education · AI**
+<p align="center">
+  <a href="https://github.com/sofiaricopinto/web-sofia"><img width="48%" src="./assets/projects/sofia.svg" alt="Sofía Rico — Personal website for a singer and educator" /></a>
+  <a href="https://github.com/albertomx2/web_100xrock"><img width="48%" src="./assets/projects/100xrock.svg" alt="100xRock — Events, radio and participation website" /></a>
+  <a href="https://github.com/albertomx2/raices-cat"><img width="48%" src="./assets/projects/raices.svg" alt="Raíces CAT — Web presence for an early intervention centre" /></a>
+  <a href="https://github.com/albertomx2/Gestion-Jornada"><img width="48%" src="./assets/projects/work-schedule.svg" alt="Work Schedule — Shifts, time tracking and PDF reports" /></a>
+</p>
 
-An inclusive classroom platform supporting learners with complex communication and access needs.
+<sub>01 · Sofía Rico: website developed by me and hosted under Sofía's account so she retains ownership of her code.</sub>
 
-`Inclusive technology` · `Education` · `AI`
+## Technology stack
 
-</td>
-<td width="50%" valign="top">
+<p align="center">
+  <img src="./assets/technology-stack.svg" alt="Python, TypeScript, JavaScript, React, Next.js, PostgreSQL, Docker, AI and LLMs, n8n, Linux" width="100%" />
+</p>
 
-### [FluentLab](https://github.com/albertomx2/fluentlab)
-**Language learning · AI**
+## More projects
 
-A personal language-learning project with structured grammar practice, vocabulary and flashcard review.
+- [Intelligent Expense Tracking](https://github.com/albertomx2/gastos-inteligentes) — early Telegram and n8n automation architecture.
+- [English Trainer](https://github.com/albertomx2/english-trainer) — earlier language-learning prototype.
 
-`Language learning` · `Personal tools`
+## Research & engineering
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+My academic work focuses on integrated sensing and communications (ISAC), wireless networks, digital twins and robotics. Explore the research projects at [@ammendezuc3m](https://github.com/ammendezuc3m).
 
-### [Cesta Clara](https://github.com/albertomx2/cesta-clara)
-**Data products · Consumer tools**
-
-Compare grocery products, offers and unit prices to make shopping lists more transparent.
-
-`Data processing` · `Price comparison`
-
-</td>
-<td width="50%" valign="top">
-
-### [AItana](https://github.com/albertomx2/AItana)
-**Conversational AI · Automation**
-
-A Telegram assistant with conversation memory and basic expense logging.
-
-`Python` · `Telegram` · `LLMs`
-
-</td>
-</tr>
-</table>
-
-## Web development & client projects
-
-| Project | Overview |
-| --- | --- |
-| [Sofía Rico — Artist Portfolio](https://github.com/sofiaricopinto/web-sofia) | Artist portfolio website developed by me and hosted under Sofía's account so she retains ownership of her code. |
-| [100xRock](https://github.com/albertomx2/web_100xrock) | Music association website with events, radio and participation forms. |
-| [Raíces CAT](https://github.com/albertomx2/raices-cat) | Website project for an early intervention centre in Almagro. |
-
-## Other software experiments
-
-| Project | Overview |
-| --- | --- |
-| [Movie Matcher](https://github.com/albertomx2/movie-matcher) | Collaborative movie discovery, proposals and voting. |
-| [Comedor Invisible](https://github.com/albertomx2/comedor-invisible) | Local food-sharing platform prototype. |
-| [Work Schedule Planner](https://github.com/albertomx2/Gestion-Jornada) | Personal shift, time and holiday planning. |
-| [Intelligent Expense Tracking](https://github.com/albertomx2/gastos-inteligentes) | Early architecture for Telegram and n8n expense automation. |
-
-## Technical interests
-
-`Python` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `PostgreSQL` · `Docker` · `n8n` · `AI systems`
-
-## Research
-
-For my academic work on integrated sensing and communications (ISAC), wireless networks, digital twins and robotics, see [@ammendezuc3m](https://github.com/ammendezuc3m).
-
----
-
-<sub>Repositories span prototypes, experiments and deployed projects; consult each README for its current scope, setup and limitations.</sub>
+<sub>Projects range from prototypes to deployed applications. Each repository documents its actual scope and limitations.</sub>
