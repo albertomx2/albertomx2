@@ -21,9 +21,9 @@
 
 ### Ariadne
 
-An inclusive classroom platform connecting learner profiles, classroom activities and communication supports.
+An inclusive classroom prototype connecting learner profiles, classroom activities and communication supports.
 
-TypeScript · React · Supabase
+TypeScript · Next.js · Supabase
 
 [Source code](https://github.com/albertomx2/ariadne) · [Demo](https://ariadne-opal.vercel.app)
 
